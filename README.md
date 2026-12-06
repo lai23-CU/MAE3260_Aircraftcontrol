@@ -48,7 +48,7 @@ My contributions included:
 
 ### Aircraft Pitch Dynamics
 
-![Aircraft Pitch Dynamics](Aircraft Pitch Dynamics.png)
+![Aircraft Pitch Dynamics](Aircraft%20Pitch%20Dynamics.png)
 
 *Aircraft pitch dynamics illustrating pitch angle, pitch angular velocity, elevator deflection, and the center of gravity.*
 
@@ -332,7 +332,7 @@ The team investigated proportional (P) and proportional-derivative (PD) control 
 
 ### Feedback Control Block Diagram
 
-![Feedback Control Block Diagram](Feedback Control Block Diagram.png)
+![Feedback Control Block Diagram](Feedback%20Control%20Block%20Diagram.png)
 
 *Closed-loop aircraft pitch control system incorporating proportional feedback, pitch-rate feedback, and an external disturbance.*
 
