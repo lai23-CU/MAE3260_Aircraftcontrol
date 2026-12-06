@@ -1,3 +1,16 @@
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  }
+};
+</script>
+
+<script async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+
 # Pitch Perfect: Aircraft Pitch Dynamics and Control
 
 **Cornell University | MAE 3260: System Dynamics | Fall 2026**
